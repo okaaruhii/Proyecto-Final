@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITLA - Calidad en la Gestión</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="bg-dark py-3">
+        <div class="container-fluid px-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <a href="/" class="d-flex align-items-center text-decoration-none">
+                <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid" style="height: 60px;">
+            </a>
+            <div class="d-flex align-items-center gap-4 flex-grow-1 flex-md-grow-0 justify-content-end">
+                <div class="input-group input-group-sm" style="max-width: 400px; width: 100%;">
+                    <input type="search" class="form-control rounded-start-pill border-0 px-3" placeholder="¿Qué quieres buscar?" aria-label="Buscar">
+                    <button class="btn btn-danger rounded-end-pill px-3" type="button">
+                        <i class="bi bi-search text-white"></i>
+                    </button>
+                </div>
+                <div class="d-none d-sm-flex gap-3">
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-grid-3x3-gap-fill fs-5"></i>
+                    </a>
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-globe-americas fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-xl bg-body-tertiary shadow-sm py-2">
+        <div class="container-fluid px-4">
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-2 fw-medium text-center text-xl-start">
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown">Sobre ITLA</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Historia</a></li>
+                            <li><a class="dropdown-item" href="#">Autoridades</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown">Oferta Académica</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Tecnólogos</a></li>
+                            <li><a class="dropdown-item" href="#">Educación Permanente</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Admisiones</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Becas</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Estudiantes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Orbi</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Docentes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Portal Docente</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">ITLA Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Transparencia</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Actualidad</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BANNER INTERIOR -->
+    <div class="position-relative overflow-hidden">
+        <img src="cieloitla.jpg" alt="Calidad en la Gestión" class="w-100 object-fit-cover" style="height: 150px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-between px-5">
+            <h2 class="text-white fw-bold fs-3">Calidad en la gestión</h2>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item">
+                        <a href="#" class="text-danger fw-semibold text-decoration-none">Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item text-white fw-bold active" aria-current="page">Calidad en la gestión</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container py-5">
+        <div class="card border rounded-3 shadow-sm p-4 p-md-5">
+            <div class="row g-4">
+
+                <!-- COLUMNA IZQUIERDA -->
+                <div class="col-12 col-lg-8">
+
+                    <!-- Título con línea roja -->
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <i class="bi bi-bar-chart-fill text-secondary fs-4"></i>
+                        <div>
+                            <h6 class="fw-bold text-primary mb-0">Calidad en la gestión</h6>
+                            <hr class="border-danger border-2 opacity-100 mt-1 mb-0" style="width: 60px;">
+                        </div>
+                    </div>
+
+                    <!-- Descripción -->
+                    <p class="small text-dark mb-4">
+                        En el ITLA estamos comprometidos con la satisfacción de nuestros clientes, a través de la mejora continua de nuestros procesos. El Departamento de Calidad en la Gestión, es el encargado del sistema de garantía interno de calidad. Vela por el cumplimiento de las políticas y procedimientos institucionales.
+                    </p>
+
+                    <!-- Principales actividades -->
+                    <p class="fw-bold text-dark small mb-2">Principales actividades:</p>
+                    <ul class="small text-dark mb-4">
+                        <li class="mb-1">Seguimiento a los procesos institucionales</li>
+                        <li class="mb-1">Mide y evalúa la satisfacción de los servicios académicos</li>
+                        <li class="mb-1">Mide y evalúa la satisfacción docente</li>
+                        <li class="mb-1">Recibe y canaliza las quejas y sugerencias</li>
+                        <li class="mb-1">Seguimiento al cumplimiento de políticas y normas ISO 9001-2015</li>
+                    </ul>
+
+                    <!-- Certificaciones de Calidad -->
+                    <p class="fw-bold text-dark small mb-2">Certificaciones de Calidad</p>
+                    <ul class="small text-dark mb-4">
+                        <li class="mb-1">Norma ISO 9001-2015</li>
+                    </ul>
+
+                    <!-- Reconocimientos y Premios -->
+                    <p class="fw-bold text-dark small mb-2">Reconocimientos y Premios</p>
+                    <ul class="small text-dark mb-0">
+                        <li class="mb-1">Noviembre 2023 reconocimiento SISMAP 3er lugar ranking trayectoria de calidad en la gestión.</li>
+                        <li class="mb-1">Junio 2024 premio MESCYT de excelencia académica, evaluación quinquenal.</li>
+                        <li class="mb-1">Septiembre 2024 reconocimiento por trayectoria en la implementación y cumplimiento de la Carta Compromiso al Ciudadano.</li>
+                        <li class="mb-1">Premio Nacional a la Calidad 2006– Medalla de Plata</li>
+                        <li class="mb-1">Premio Nacional a la Calidad 2008 – Medalla Oro</li>
+                        <li class="mb-1">Premio Nacional a la Calidad 2009– Medalla Oro</li>
+                        <li class="mb-1">Premio Nacional a la Calidad 2010 Medalla Oro</li>
+                        <li class="mb-1">Gran Premio Nacional a la Calidad 2012</li>
+                    </ul>
+
+                </div>
+
+                <!-- COLUMNA DERECHA -->
+                <div class="col-12 col-lg-4">
+
+                    <!-- Card contacto -->
+                    <div class="card border rounded-3 shadow-sm p-3 mb-3">
+                        <h6 class="fw-bold text-dark mb-3">Departamento de Calidad en la Gestión</h6>
+                        <p class="small text-dark mb-2">
+                            <i class="bi bi-envelope-fill text-dark me-2"></i>
+                            <a href="mailto:calidad@itla.edu.do" class="text-dark text-decoration-none">calidad@itla.edu.do</a>
+                        </p>
+                        <p class="small text-dark mb-0">
+                            <i class="bi bi-telephone-fill text-dark me-2"></i>
+                            <a href="tel:8097384852" class="text-dark text-decoration-none">809-738-4852</a>
+                        </p>
+                    </div>
+
+                    <!-- Links de documentos -->
+                    <div class="d-flex flex-column gap-2 mb-3">
+
+                        <div class="card border rounded-3 shadow-sm px-3 py-2 d-flex flex-row align-items-center justify-content-between">
+                            <span class="small text-dark">Plan Estratégico Institucional</span>
+                            <a href="#" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; padding: 0;">
+                                <i class="bi bi-arrow-right text-white" style="font-size: 13px;"></i>
+                            </a>
+                        </div>
+
+                        <div class="card border rounded-3 shadow-sm px-3 py-2 d-flex flex-row align-items-center justify-content-between">
+                            <span class="small text-dark">Mapa de Procesos</span>
+                            <a href="#" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; padding: 0;">
+                                <i class="bi bi-arrow-right text-white" style="font-size: 13px;"></i>
+                            </a>
+                        </div>
+
+                        <div class="card border rounded-3 shadow-sm px-3 py-2 d-flex flex-row align-items-center justify-content-between">
+                            <span class="small text-dark">Carta Compromiso al Ciudadano</span>
+                            <a href="#" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; padding: 0;">
+                                <i class="bi bi-arrow-right text-white" style="font-size: 13px;"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Páginas relacionadas -->
+                    <p class="small fw-bold text-dark text-uppercase mb-2">Páginas Relacionadas</p>
+                    <div class="d-flex flex-column gap-2 mb-3">
+
+                        <div class="card border rounded-3 shadow-sm px-3 py-2 d-flex flex-row align-items-center justify-content-between">
+                            <span class="small text-dark">quejas y sugerencias</span>
+                            <a href="#" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; padding: 0;">
+                                <i class="bi bi-box-arrow-up-right text-white" style="font-size: 11px;"></i>
+                            </a>
+                        </div>
+
+                        <div class="card border rounded-3 shadow-sm px-3 py-2 d-flex flex-row align-items-center justify-content-between">
+                            <span class="small text-dark">estadísticas carta compromiso</span>
+                            <a href="#" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; padding: 0;">
+                                <i class="bi bi-box-arrow-up-right text-white" style="font-size: 11px;"></i>
+                            </a>
+                        </div>
+
+                        <div class="card border rounded-3 shadow-sm px-3 py-2 d-flex flex-row align-items-center justify-content-between">
+                            <span class="small text-dark">Mapa de Procesos Aprobado compressed.pdf</span>
+                            <a href="#" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; padding: 0;">
+                                <i class="bi bi-box-arrow-up-right text-white" style="font-size: 11px;"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Formulario solicita más información -->
+                    <div class="card border rounded-3 shadow-sm p-3">
+                        <h6 class="fw-bold text-dark mb-3">Solicita más información</h6>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold text-dark">Nombre <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control form-control-sm rounded-2 border">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold text-dark">Correo electrónico <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control form-control-sm rounded-2 border">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold text-dark">Comentarios</label>
+                            <textarea class="form-control form-control-sm rounded-2 border" rows="4" placeholder="Escribe tu consulta o comentario..."></textarea>
+                        </div>
+
+                        <button type="button" class="btn btn-primary w-100 fw-bold rounded-2">Enviar Solicitud</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BANNER INSCRÍBETE -->
+    <div class="position-relative overflow-hidden text-center">
+        <img src="Banner Campus.jpg" alt="ITLA Campus" class="w-100 object-fit-cover" style="height: 200px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-25 d-flex align-items-center justify-content-center flex-column gap-3">
+            <h2 class="text-white fw-bold fs-3">¡Tu futuro profesional empieza aquí!</h2>
+            <a href="#" class="btn btn-danger rounded-pill px-4 fw-bold">INSCRÍBETE</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-danger text-white py-5">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+
+                <div class="col-12 col-md-3 d-flex flex-column align-items-center align-items-md-start border-end border-white border-opacity-25 pe-4">
+                    <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid mb-3" style="max-height: 80px;">
+                    <p class="small text-white text-opacity-75">
+                        El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Conócenos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Historia</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Autoridades</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Misión y Visión</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Contáctanos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</li>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>info@itla.edu.do</li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Búscanos</h6>
+                    <p class="small">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11608, R.D.</p>
+                    <div class="bg-white bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center p-3">
+                        <a href="https://maps.google.com" target="_blank" class="text-white small">
+                            <i class="bi bi-geo-alt-fill me-1"></i>Ver en Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Infórmate</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Términos de Uso</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Política de Privacidad</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr class="border-white border-opacity-25 mt-4">
+            <div class="text-center small text-white text-opacity-75">
+                © 2026 Instituto Tecnológico de las Américas. Todos los derechos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

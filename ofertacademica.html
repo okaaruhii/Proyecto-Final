@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ITLA - Técnico Superior</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"/>
+  </head>
+  <body>
+    <header class="bg-dark py-3">
+      <div class="container-fluid px-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <a href="/" class="d-flex align-items-center text-decoration-none">
+          <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid" style="height: 60px"/>
+        </a>
+        <div class="d-flex align-items-center gap-4 flex-grow-1 flex-md-grow-0 justify-content-end">
+          <div class="input-group input-group-sm" style="max-width: 400px; width: 100%">
+            <input type="search" class="form-control rounded-start-pill border-0 px-3" placeholder="¿Qué quieres buscar?" aria-label="Buscar"/>
+            <button class="btn btn-danger rounded-end-pill px-3" type="button">
+              <i class="bi bi-search text-white"></i>
+            </button>
+          </div>
+          <div class="d-none d-sm-flex gap-3">
+            <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+              <i class="bi bi-grid-3x3-gap-fill fs-5"></i>
+            </a>
+            <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+              <i class="bi bi-globe-americas fs-5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar navbar-expand-xl bg-body-tertiary shadow-sm py-2">
+      <div class="container-fluid px-4">
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+          <ul class="navbar-nav gap-2 fw-medium text-center text-xl-start">
+            <li class="nav-item">
+              <a class="nav-link text-danger fw-bold px-3" href="#">Inicio</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Sobre ITLA</a>
+              <ul class="dropdown-menu border-0 shadow">
+                <li><a class="dropdown-item" href="#">Historia</a></li>
+                <li><a class="dropdown-item" href="#">Autoridades</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Oferta Académica</a>
+              <ul class="dropdown-menu border-0 shadow">
+                <li><a class="dropdown-item" href="#">Tecnólogos</a></li>
+                <li><a class="dropdown-item" href="#">Educación Permanente</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-danger fw-bold px-3" href="#">Admisiones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark px-3" href="#">Becas</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Estudiantes</a>
+              <ul class="dropdown-menu border-0 shadow">
+                <li><a class="dropdown-item" href="#">Orbi</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Docentes</a>
+              <ul class="dropdown-menu border-0 shadow">
+                <li><a class="dropdown-item" href="#">Portal Docente</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link text-dark px-3" href="#">ITLA Alumni</a></li>
+            <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Transparencia</a></li>
+            <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Actualidad</a></li>
+            <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Contactos</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- BANNER INTERIOR -->
+    <div class="position-relative overflow-hidden">
+      <img src="Banner Campus.jpg" alt="Técnico Superior" class="w-100 object-fit-cover" style="height: 150px"/>
+      <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-between px-5">
+        <h2 class="text-white fw-bold fs-3">Técnico Superior</h2>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item">
+              <a href="#" class="text-danger fw-semibold text-decoration-none">Inicio</a>
+            </li>
+            <li class="breadcrumb-item text-white fw-bold active" aria-current="page">Técnico Superior</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- SECCIÓN TÉCNICO SUPERIOR -->
+    <div class="container px-4 py-5">
+      <h2 class="fw-bold text-danger mb-1">
+        <i class="bi bi-buildings text-danger me-2"></i>Técnico Superior
+      </h2>
+      <hr class="border-danger border-2 opacity-100 w-25 mb-5"/>
+
+      <div class="row row-cols-1 row-cols-md-4 g-4">
+
+        <!-- CARD 1 - Ciberseguridad -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="ciberseguridad.jpg" class="card-img-top object-fit-cover" alt="Ciberseguridad" style="height: 180px"/>
+              <span class="position-absolute top-0 start-0 bg-danger text-white fw-bold px-3 py-1 rounded-bottom-end">NUEVA</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Tecnólogo en Ciberseguridad</h6>
+              <p class="small text-dark mb-1">2 años (6 cuatrimestres) | 114 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Semipresencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Santo Domingo Norte</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 - Videojuegos -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="simulaciones-de-video-juegos.jpg" class="card-img-top object-fit-cover" alt="Videojuegos" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Simulaciones Interactivas y Videojuegos</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 105 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 - Telecomunicaciones -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="torres-telecomunicaciones.jpg" class="card-img-top object-fit-cover" alt="Telecomunicaciones" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Telecomunicaciones</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 128 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4 - Inteligencia Artificial -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="Inteligencia-Artificial.avif" class="card-img-top object-fit-cover" alt="Inteligencia Artificial" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Inteligencia Artificial</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 105 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 5 - Informática Forense -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="forense.webp" class="card-img-top object-fit-cover" alt="Informática Forense" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Informática Forense</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 116 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 6 - Energías Renovables -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="energia-renovable.jpeg" class="card-img-top object-fit-cover" alt="Energías Renovables" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Energías Renovables</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 129 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 7 - Redes de Información -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="redes-de-la-informacion.jpeg" class="card-img-top object-fit-cover" alt="Redes de Información" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Redes de Información</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 141 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 8 - Mecatrónica -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="mecatronica.jpg" class="card-img-top object-fit-cover" alt="Mecatrónica" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Mecatrónica</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 181 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 9 - Manufactura Automatizada -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="manufacturaautomatizada.jpeg" class="card-img-top object-fit-cover" alt="Manufactura Automatizada" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Manufactura Automatizada</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 163 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 10 - Manufactura de Dispositivos Médicos -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="manofactura.jpeg" class="card-img-top object-fit-cover" alt="Manufactura de Dispositivos Médicos" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Manufactura de Dispositivos Médicos</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 154 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 11 - Diseño Industrial -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="diseñoindustrial.jpg" class="card-img-top object-fit-cover" alt="Diseño Industrial" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Diseño Industrial</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 162 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 12 - Multimedia -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="multimedia.jpg" class="card-img-top object-fit-cover" alt="Multimedia" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Multimedia</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 151 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 13 - Desarrollo de Software -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="software.jpeg" class="card-img-top object-fit-cover" alt="Desarrollo de Software" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Desarrollo de Software</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 138 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 14 - Gestión de Bases de Datos -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="basededatos.jpg" class="card-img-top object-fit-cover" alt="Gestión de Bases de Datos" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Gestión de Bases de Datos</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 132 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 15 - Seguridad Informática -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="seguridad-informatica.jpeg" class="card-img-top object-fit-cover" alt="Seguridad Informática" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Seguridad Informática</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 122 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 16 - Electrónica -->
+        <div class="col">
+          <div class="card h-100 border rounded-4 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <img src="sonido.jpg" class="card-img-top object-fit-cover" alt="Sonido" style="height: 180px"/>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h6 class="card-title fw-bold text-danger text-uppercase">Sonido</h6>
+              <p class="small text-dark mb-1">2 años y 4 meses | 158 créditos cuatrimestres</p>
+              <p class="small text-dark mb-1">Modalidad: Presencial</p>
+              <a href="#" class="text-danger small fw-semibold text-decoration-none mb-3">Recinto Caleta</a>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#" class="btn btn-outline-dark rounded-pill fw-bold btn-sm px-3">DETALLE</a>
+                <a href="#" class="btn btn-dark rounded-pill fw-bold btn-sm px-3">INSCRIBIRME</a>
+              </div>
+              <div class="text-center mt-2"><i class="bi bi-share text-muted small"></i></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- BANNER INSCRÍBETE -->
+    <div class="position-relative overflow-hidden text-center">
+      <img src="Banner Campus.jpg" alt="ITLA Campus" class="w-100 object-fit-cover" style="height: 200px"/>
+      <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-25 d-flex align-items-center justify-content-center flex-column gap-3">
+        <h2 class="text-white fw-bold fs-3">¡Tu futuro profesional empieza aquí!</h2>
+        <a href="#" class="btn btn-danger rounded-pill px-4 fw-bold">INSCRÍBETE</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-danger text-white py-5">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+
+          <div class="col-12 col-md-3 d-flex flex-column align-items-center align-items-md-start border-end border-white border-opacity-25 pe-4">
+            <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid mb-3" style="max-height: 80px"/>
+            <p class="small text-white text-opacity-75">
+              El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+            </p>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold text-uppercase mb-3">Conócenos</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">Historia</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">Autoridades</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">Misión y Visión</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold text-uppercase mb-3">Contáctanos</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</li>
+              <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</li>
+              <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>info@itla.edu.do</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold text-uppercase mb-3">Búscanos</h6>
+            <p class="small">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11608, R.D.</p>
+            <div class="bg-white bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center" style="height: 80px">
+              <a href="https://maps.google.com" target="_blank" class="text-white small">
+                <i class="bi bi-geo-alt-fill me-1"></i>Ver en Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold text-uppercase mb-3">Infórmate</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">Términos de Uso</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">Política de Privacidad</a></li>
+              <li class="mb-2"><a href="#" class="text-white text-decoration-none">Preguntas Frecuentes</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <hr class="border-white border-opacity-25 mt-4"/>
+        <div class="text-center small text-white text-opacity-75">
+          © 2026 Instituto Tecnológico de las Américas. Todos los derechos reservados.
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

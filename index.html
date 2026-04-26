@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITLA</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <header class="bg-dark py-3">
+        <div class="container-fluid px-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+
+            <a href="/" class="d-flex align-items-center text-decoration-none">
+                <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid" style="height: 60px;">
+            </a>
+
+            <div class="d-flex align-items-center gap-4 flex-grow-1 flex-md-grow-0 justify-content-end">
+
+                <div class="input-group input-group-sm" style="max-width: 400px; width: 100%;">
+                    <input type="search" class="form-control rounded-start-pill border-0 px-3" placeholder="¿Qué quieres buscar?" aria-label="Buscar">
+                    <button class="btn btn-danger rounded-end-pill px-3" type="button">
+                        <i class="bi bi-search text-white"></i>
+                    </button>
+                </div>
+
+                <div class="d-none d-sm-flex gap-3">
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-grid-3x3-gap-fill fs-5"></i>
+                    </a>
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-globe-americas fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-xl bg-body-tertiary shadow-sm py-2">
+        <div class="container-fluid px-4">
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-2 fw-medium text-center text-xl-start">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-danger fw-bold px-3" href="#">Inicio</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Sobre ITLA
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Historia</a></li>
+                            <li><a class="dropdown-item" href="#">Autoridades</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Oferta Académica
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Tecnólogos</a></li>
+                            <li><a class="dropdown-item" href="#">Educación Permanente</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-danger fw-bold px-3" href="#">Admisiones</a>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Becas</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Estudiantes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Orbi</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Docentes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Portal Docente</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">ITLA Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Transparencia</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Actualidad</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Contactos</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO / BANNER -->
+    <div class="position-relative overflow-hidden">
+        <img src="Admisiones 2026.jpg" alt="Banner ITLA" class="w-100 object-fit-cover" style="height: 500px;">
+    </div>
+
+    <!-- SECCIÓN DE SERVICIOS -->
+    <div class="container py-5">
+        <div class="row g-0 border rounded-3 overflow-hidden text-center">
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-globe-americas fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">ITLA Internacional</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-laptop fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Plataforma Virtual</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-translate fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Escuela de Idiomas</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-patch-check fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">ITLA Test Center</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-person-walking fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Deportes y Cultura</p>
+            </div>
+
+        </div>
+
+        <div class="row g-0 border rounded-3 overflow-hidden text-center mt-3">
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-signpost-split fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Programa de Extensión</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-person-badge fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Egresados</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-geo-alt fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Recintos y Extensiones</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-mortarboard fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">ITLAcademy</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl p-4 border">
+                <i class="bi bi-box fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Protoscanner 3D</p>
+            </div>
+
+        </div>
+
+        <div class="row g-0 border rounded-3 overflow-hidden text-center mt-3 justify-content-center">
+
+            <div class="col-6 col-md-4 col-xl-2 p-4 border">
+                <i class="bi bi-send fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Emprendimiento e Innovación</p>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-2 p-4 border">
+                <i class="bi bi-card-image fs-1 text-danger mb-3 d-block"></i>
+                <p class="fw-bold small text-uppercase mb-0">Graduación</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BANNER SECUNDARIO -->
+    <div class="position-relative overflow-hidden text-center">
+        <img src="Banner Campus.jpg" alt="ITLA Campus" class="w-100 object-fit-cover" style="height: 200px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-25 d-flex align-items-center justify-content-center flex-column gap-3">
+            <h2 class="text-white fw-bold fs-3">¡Tu futuro profesional empieza aquí!</h2>
+            <a href="#" class="btn btn-danger rounded-pill px-4 fw-bold">INSCRÍBETE</a>
+        </div>
+    </div>
+
+    <!-- SECCIÓN NUEVAS CARRERAS -->
+    <div class="container px-4 py-5">
+
+        <h2 class="fw-bold text-dark mb-1">
+            <i class="bi bi-buildings text-danger me-2"></i>Nuevas Carreras
+        </h2>
+        <hr class="border-danger border-2 opacity-100 w-25 mb-5">
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <div class="col">
+                <div class="card h-100 overflow-hidden border-0 rounded-4 shadow">
+                    <img src="simulaciones-de-video-juegos.jpg" class="card-img h-100 object-fit-cover" alt="Simulaciones">
+                    <div class="card-img-overlay d-flex align-items-center justify-content-center">
+                        <div class="border border-2 border-white p-3 text-center">
+                            <h5 class="card-title text-white fw-bold">Simulaciones Interactivas y Videojuegos</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 overflow-hidden border-0 rounded-4 shadow">
+                    <img src="torres-telecomunicaciones.jpg" class="card-img h-100 object-fit-cover" alt="Telecomunicaciones">
+                    <div class="card-img-overlay d-flex align-items-center justify-content-center">
+                        <div class="border border-2 border-white p-3 text-center">
+                            <h5 class="card-title text-white fw-bold">Telecomunicaciones</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 overflow-hidden border-0 rounded-4 shadow">
+                    <img src="Inteligencia-Artificial.avif" class="card-img h-100 object-fit-cover" alt="Inteligencia Artificial">
+                    <div class="card-img-overlay d-flex align-items-center justify-content-center">
+                        <div class="border border-2 border-white p-3 text-center">
+                            <h5 class="card-title text-white fw-bold">Inteligencia Artificial</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="#" class="btn btn-outline-dark rounded-pill px-5 fw-bold">+ CARRERAS</a>
+        </div>
+
+    </div>
+
+    <!-- SECCIÓN ÚLTIMAS NOVEDADES -->
+    <div class="container px-4 py-5">
+
+        <h2 class="fw-bold text-dark mb-1">
+            <i class="bi bi-buildings text-danger me-2"></i>Últimas Novedades
+        </h2>
+        <hr class="border-danger border-2 opacity-100 w-25 mb-5">
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm">
+                    <img src="noticia1.jpg" class="card-img-top object-fit-cover" alt="Noticia 1" style="height: 220px;">
+                    <div class="card-body d-flex flex-column">
+                        <p class="text-muted small mb-1">Abril 20, 2026</p>
+                        <h6 class="card-title text-danger fw-bold">Twitch llega al ITLA con workshop exclusivo para impulsar el talento digital joven</h6>
+                        <p class="card-text text-dark small flex-grow-1">Santo Domingo. La plataforma global Twitch, líder mundial en transmisiones en vivo y comunidad digital de creadores, realizó un workshop exclusivo en el Instituto Tecnológico de las Américas (ITLA), donde impactó a más de 100 estudiantes destacados, como parte de las actividades del Segundo Festival Latinoamericano de Creadores de Contenido. El encuentro fue conducido por Nicolás Comellec, ejecutivo de la división hispana de Twitch [...]</p>
+                        <a href="#" class="btn btn-outline-dark rounded-pill mt-3 fw-bold">LEER MÁS</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm">
+                    <img src="noticia2.jpg" class="card-img-top object-fit-cover" alt="Noticia 2" style="height: 220px;">
+                    <div class="card-body d-flex flex-column">
+                        <p class="text-muted small mb-1">Abril 17, 2026</p>
+                        <h6 class="card-title text-danger fw-bold">ITLA y MIVED avanzan en proyectos de expansión y fortalecimiento de infraestructura institucional</h6>
+                        <p class="card-text text-dark small flex-grow-1">Santo Domingo. El rector del Instituto Tecnológico de las Américas (ITLA), Jimmy Rosario, recibió una delegación del Ministerio de la Vivienda y Edificaciones (MIVED), en un encuentro de seguimiento a los proyectos de infraestructura que la institución proyecta desarrollar durante el presente año. Durante la reunión, ambas partes abordaron los avances relacionados con la apertura […]</p>
+                        <a href="#" class="btn btn-outline-dark rounded-pill mt-3 fw-bold">LEER MÁS</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm">
+                    <img src="noticia3.jpg" class="card-img-top object-fit-cover" alt="Noticia 3" style="height: 220px;">
+                    <div class="card-body d-flex flex-column">
+                        <p class="text-muted small mb-1">Abril 15, 2026</p>
+                        <h6 class="card-title text-danger fw-bold">Estudiantes del ITLA son reconocidos tras histórica participación en competencia de la NASA</h6>
+                        <p class="card-text text-dark small flex-grow-1">Santo Domingo. El Instituto Tecnológico de las Américas (ITLA) celebró un acto de reconocimiento en honor a los estudiantes, docentes y colaboradores que formaron parte del proyecto RDX, iniciativa que llevó a la institución a representar a la República Dominicana en la prestigiosa competencia Human Exploration Rover Challenge (HERC) 2026 de la NASA. La actividad estuvo encabezada por […]</p>
+                        <a href="#" class="btn btn-outline-dark rounded-pill mt-3 fw-bold">LEER MÁS</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="#" class="btn btn-outline-dark rounded-pill px-5 fw-bold">MÁS NOVEDADES</a>
+        </div>
+
+    </div>
+    <!-- ↑ CIERRE CORRECTO de Últimas Novedades -->
+
+    <!-- BANNER CARTA COMPROMISO -->
+    <div class="bg-danger py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+
+                <div class="col-12 col-md-6 text-white ps-4">
+                    <h2 class="fw-bold mb-4">Carta Compromiso al Ciudadano</h2>
+                    <a href="#" class="btn btn-outline-light rounded-pill px-5 fw-bold">VER CARTA</a>
+                </div>
+
+                <div class="col-12 col-md-6 text-center">
+    <img src="Footer.png" alt="Carta Compromiso" class="img-fluid w-100">
+    <div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-danger text-white py-5">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+
+                <!-- LOGO -->
+                <div class="col-12 col-md-3 d-flex flex-column align-items-center align-items-md-start border-end border-white border-opacity-25 pe-4">
+                    <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid mb-3" style="max-height: 80px;">
+                    <p class="small text-white text-opacity-75">
+                        El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                    </p>
+                </div>
+
+                <!-- CONÓCENOS -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Conócenos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Historia</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Autoridades</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Misión y Visión</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTÁCTANOS -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Contáctanos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</li>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>info@itla.edu.do</li>
+                    </ul>
+                </div>
+
+                <!-- BÚSCANOS -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Búscanos</h6>
+                    <p class="small">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11608, R.D.</p>
+                    <div class="bg-white bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center p-3">
+                        <a href="https://maps.google.com" target="_blank" class="text-white small">
+                            <i class="bi bi-geo-alt-fill me-1"></i>Ver en Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- INFÓRMATE -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Infórmate</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Términos de Uso</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Política de Privacidad</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- LÍNEA INFERIOR -->
+            <hr class="border-white border-opacity-25 mt-4">
+            <div class="text-center small text-white text-opacity-75">
+                © 2026 Instituto Tecnológico de las Américas. Todos los derechos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

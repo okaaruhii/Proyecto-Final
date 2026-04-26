@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITLA - Café Digital</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <header class="bg-dark py-3">
+        <div class="container-fluid px-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <a href="/" class="d-flex align-items-center text-decoration-none">
+                <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid" style="height: 60px;">
+            </a>
+            <div class="d-flex align-items-center gap-4 flex-grow-1 flex-md-grow-0 justify-content-end">
+                <div class="input-group input-group-sm" style="max-width: 400px; width: 100%;">
+                    <input type="search" class="form-control rounded-start-pill border-0 px-3" placeholder="¿Qué quieres buscar?" aria-label="Buscar">
+                    <button class="btn btn-danger rounded-end-pill px-3" type="button">
+                        <i class="bi bi-search text-white"></i>
+                    </button>
+                </div>
+                <div class="d-none d-sm-flex gap-3">
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-grid-3x3-gap-fill fs-5"></i>
+                    </a>
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-globe-americas fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-xl bg-body-tertiary shadow-sm py-2">
+        <div class="container-fluid px-4">
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-2 fw-medium text-center text-xl-start">
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown">Sobre ITLA</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Historia</a></li>
+                            <li><a class="dropdown-item" href="#">Autoridades</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown">Oferta Académica</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Tecnólogos</a></li>
+                            <li><a class="dropdown-item" href="#">Educación Permanente</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Admisiones</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Becas</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Estudiantes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Orbi</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Docentes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Portal Docente</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">ITLA Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Transparencia</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Actualidad</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BANNER INTERIOR -->
+    <div class="position-relative overflow-hidden">
+        <img src="cieloitla.jpg" alt="Café Digital" class="w-100 object-fit-cover" style="height: 150px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-between px-5">
+            <h2 class="text-white fw-bold fs-3">Café Digital ITLA</h2>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item">
+                        <a href="#" class="text-danger fw-semibold text-decoration-none">Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item text-white fw-bold active" aria-current="page">Café Digital</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container px-4 py-5">
+        <div class="row g-4">
+
+            <!-- COLUMNA PRINCIPAL -->
+            <div class="col-12 col-md-8">
+
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <h5 class="fw-bold text-danger mb-0 border-bottom border-danger border-2 pb-1">Café Digital ITLA</h5>
+                    </div>
+
+                    <h6 class="fw-bold text-danger text-uppercase">Un Café con el Rector: Iniciativa de Mejora Institucional en el ITLA</h6>
+                    <p class="text-muted small mb-3">Fecha de ejecución: Octubre 2024 – Junio 2025</p>
+
+                    <p class="text-dark small">Durante los meses de octubre de 2024 a junio de 2025, el rector del Instituto Tecnológico de las Américas (ITLA) lideró la iniciativa "Un Café con el Rector". El objetivo principal fue conocer las percepciones de la comunidad estudiantil sobre diversos aspectos de la institución, tales como:</p>
+
+                    <ul class="small text-dark">
+                        <li>Calidad académica</li>
+                        <li>Servicios disponibles</li>
+                        <li>Infraestructura</li>
+                        <li>Recursos tecnológicos</li>
+                    </ul>
+
+                    <p class="text-dark small">Este diálogo directo con los estudiantes permitió identificar oportunidades de mejora y fortalecer la calidad institucional.</p>
+
+                    <h6 class="fw-bold text-danger mt-3">Resultados de la iniciativa</h6>
+                    <p class="text-dark small">Se realizaron 15 encuentros con estudiantes de las diferentes carreras ofrecidas por el ITLA. Estas sesiones fueron clave para reconocer las fortalezas y debilidades del instituto. Gracias a los aportes recibidos, se han implementado acciones para mejorar la excelencia académica y la calidad de los servicios institucionales.</p>
+
+                    <h6 class="fw-bold text-danger mt-3">Continuidad y ampliación: Café Digital ITLA</h6>
+                    <p class="text-dark small">Debido al éxito de la primera etapa, se ha decidido continuar la iniciativa con una nueva fase que busca ampliar su alcance. El Café Digital ITLA permitirá incluir a todos los miembros de la comunidad ITLA: estudiantes, docentes, personal administrativo y colaboradores. Esta etapa tiene como propósito:</p>
+                    <ul class="small text-dark">
+                        <li>Recoger ideas, proyectos e iniciativas para continuar el proceso de transformación institucional.</li>
+                        <li>Fortalecer la calidad institucional y el impacto positivo de la comunidad ITLA.</li>
+                    </ul>
+
+                    <h6 class="fw-bold text-danger mt-3">Plataforma Virtual para la Comunidad ITLA</h6>
+                    <p class="text-dark small">Para facilitar la participación y la presentación de propuestas, se habilitará una plataforma virtual a la que toda la comunidad podrá acceder. Los usuarios podrán proponer proyectos e iniciativas orientadas a la mejora de la institución. Algunas de las áreas clave para las propuestas incluyen:</p>
+                    <ul class="small text-dark">
+                        <li>Aspectos académicos</li>
+                        <li>Servicios estudiantiles</li>
+                        <li>Salones de docencia</li>
+                        <li>Tecnología</li>
+                        <li>Infraestructura</li>
+                        <li>Espacios en el campus</li>
+                        <li>Otros aspectos relacionados</li>
+                    </ul>
+
+                    <h6 class="fw-bold text-danger mt-3">Categorías de Propuestas</h6>
+                    <p class="text-dark small">La plataforma estará organizada en diferentes categorías para que las propuestas sean fácilmente clasificadas y analizadas. Esto permitirá priorizar las áreas de mayor necesidad y facilitar la implementación de proyectos.</p>
+
+                    <h6 class="fw-bold text-danger mt-3">Espacio de Sugerencias</h6>
+                    <p class="text-dark small">Además de las propuestas de proyectos, se habilitará un espacio especial para que los colaboradores del ITLA puedan compartir observaciones y sugerencias constructivas sobre la gestión. Esta sección busca mejorar continuamente los procesos internos y la atención a la comunidad.</p>
+
+                    <h6 class="fw-bold text-danger text-uppercase mt-3">Instrucciones para acceder a la plataforma</h6>
+                    <ul class="small text-dark">
+                        <li><strong>Ingresa a la plataforma:</strong> Disponible próximamente</li>
+                        <li><strong>Crea tu cuenta:</strong> Si aún no tienes una cuenta, regístrate con tu correo institucional.</li>
+                        <li><strong>Selecciona una categoría:</strong> Elige el área en la que deseas hacer tu propuesta o sugerencia.</li>
+                        <li><strong>Envía tu propuesta:</strong> Llena el formulario con los detalles de tu propuesta o sugerencia.</li>
+                        <li><strong>Recibe retroalimentación:</strong> Las propuestas serán analizadas y se brindará retroalimentación sobre su viabilidad.</li>
+                    </ul>
+
+                    <h6 class="fw-bold text-danger text-uppercase mt-3">Beneficios de Participar</h6>
+                    <ul class="small text-dark">
+                        <li>Contribuir a la mejora continua del ITLA.</li>
+                        <li>Ser parte del proceso de transformación y crecimiento institucional.</li>
+                        <li>Asegurarte de que tu voz sea escuchada en la toma de decisiones importantes.</li>
+                    </ul>
+
+                </div>
+
+                <!-- FORMULARIO CAFÉ DIGITAL (AZUL) -->
+                <div class="card border-0 rounded-4 p-4 mb-4" style="background-color: #1a3a7c;">
+
+                    <!-- ESPACIO LOGO CAFÉ DIGITAL -->
+                    <div class="d-flex justify-content-end mb-3">
+                        <div class="bg-white bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                            <img src="cafe-digital.jpeg" alt="Café Digital ITLA" class="img-fluid rounded-circle">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">Correo institucional</label>
+                        <input type="email" class="form-control rounded-3 border-0" placeholder="ejemplo@itla.edu.do">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">Recinto</label>
+                        <select class="form-select rounded-3 border-0">
+                            <option value="" disabled selected>Seleccione un recinto</option>
+                            <option>La Caleta</option>
+                            <option>Santiago de los Caballeros</option>
+                            <option>San Pedro de Macorís</option>
+                            <option>Santo Domingo Este</option>
+                            <option>Santo Domingo Norte</option>
+                            <option>Bonao</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">Nombre/título de la idea <span class="fw-normal opacity-75">Máx. 100 caracteres.</span></label>
+                        <input type="text" class="form-control rounded-3 border-0" placeholder="Máx. 100 caracteres" maxlength="100">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">Problemática identificada <span class="fw-normal opacity-75">Máx. 300 caracteres.</span></label>
+                        <textarea class="form-control rounded-3 border-0" rows="3" placeholder="Describa la problemática" maxlength="300"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">Propuesta presentada</label>
+                        <textarea class="form-control rounded-3 border-0" rows="4" placeholder="Explique claramente la idea propuesta, cómo funciona, qué problema resuelve y a quién beneficia."></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">¿Cuál es el tiempo estimado para su implementación?</label>
+                        <input type="text" class="form-control rounded-3 border-0" placeholder="Ejemplo: 6 meses, 1 año">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold d-block">¿Requiere recursos económicos?</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="recursos" id="recursosSi" value="si">
+                            <label class="form-check-label text-white small" for="recursosSi">Sí</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="recursos" id="recursosNo" value="no">
+                            <label class="form-check-label text-white small" for="recursosNo">No</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold">¿Conoce iniciativas similares que hayan tenido éxito?</label>
+                        <textarea class="form-control rounded-3 border-0" rows="3"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small fw-semibold d-block">¿Requiere de un equipo de apoyo para su aplicación?</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="equipo" id="equipoSi" value="si">
+                            <label class="form-check-label text-white small" for="equipoSi">Sí</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="equipo" id="equipoNo" value="no">
+                            <label class="form-check-label text-white small" for="equipoNo">No</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label text-white small fw-semibold">Adjuntar documento o fotografía (opcional)</label>
+                        <input type="file" class="form-control rounded-3 border-0">
+                    </div>
+
+                    <button type="submit" class="btn btn-danger rounded-pill fw-bold px-5">Enviar Propuesta</button>
+
+                </div>
+
+            </div>
+
+            <!-- SIDEBAR -->
+            <div class="col-12 col-md-4">
+
+                <!-- PÁGINAS RELACIONADAS + FORMULARIO CONTACTO -->
+                <div class="card border rounded-3 shadow-sm p-4 mb-4">
+                    <h6 class="fw-bold text-dark mb-3">Páginas Relacionadas</h6>
+                    <h6 class="fw-semibold text-dark mb-3">Solicita más información</h6>
+                    <hr class="border-1 opacity-25 mt-0">
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold text-dark">Nombre <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control rounded-3 border">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold text-dark">Correo electrónico <span class="text-danger">*</span></label>
+                        <input type="email" class="form-control rounded-3 border">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold text-dark">Comentarios</label>
+                        <textarea class="form-control rounded-3 border" rows="3" placeholder="Escribe tu consulta o comentario..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn fw-bold text-white w-100 rounded-3" style="background-color: #1a3a7c;">Enviar Solicitud</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- BANNER INSCRÍBETE -->
+    <div class="position-relative overflow-hidden text-center">
+        <img src="Banner Campus.jpg" alt="ITLA Campus" class="w-100 object-fit-cover" style="height: 200px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-25 d-flex align-items-center justify-content-center flex-column gap-3">
+            <h2 class="text-white fw-bold fs-3">¡Tu futuro profesional empieza aquí!</h2>
+            <a href="#" class="btn btn-danger rounded-pill px-4 fw-bold">INSCRÍBETE</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-danger text-white py-5">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+
+                <div class="col-12 col-md-3 d-flex flex-column align-items-center align-items-md-start border-end border-white border-opacity-25 pe-4">
+                    <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid mb-3" style="max-height: 80px;">
+                    <p class="small text-white text-opacity-75">
+                        El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Conócenos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Historia</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Autoridades</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Misión y Visión</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Contáctanos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</li>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>info@itla.edu.do</li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Búscanos</h6>
+                    <p class="small">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11608, R.D.</p>
+                    <div class="bg-white bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center p-3">
+                        <a href="https://maps.google.com" target="_blank" class="text-white small">
+                            <i class="bi bi-geo-alt-fill me-1"></i>Ver en Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Infórmate</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Términos de Uso</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Política de Privacidad</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr class="border-white border-opacity-25 mt-4">
+            <div class="text-center small text-white text-opacity-75">
+                © 2026 Instituto Tecnológico de las Américas. Todos los derechos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

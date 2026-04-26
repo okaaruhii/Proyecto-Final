@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITLA - Contactos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <header class="bg-dark py-3">
+        <div class="container-fluid px-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <a href="/" class="d-flex align-items-center text-decoration-none">
+                <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid" style="height: 60px;">
+            </a>
+            <div class="d-flex align-items-center gap-4 flex-grow-1 flex-md-grow-0 justify-content-end">
+                <div class="input-group input-group-sm" style="max-width: 400px; width: 100%;">
+                    <input type="search" class="form-control rounded-start-pill border-0 px-3" placeholder="¿Qué quieres buscar?" aria-label="Buscar">
+                    <button class="btn btn-danger rounded-end-pill px-3" type="button">
+                        <i class="bi bi-search text-white"></i>
+                    </button>
+                </div>
+                <div class="d-none d-sm-flex gap-3">
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-grid-3x3-gap-fill fs-5"></i>
+                    </a>
+                    <a href="#" class="text-white text-decoration-none bg-white bg-opacity-10 rounded p-1">
+                        <i class="bi bi-globe-americas fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-xl bg-body-tertiary shadow-sm py-2">
+        <div class="container-fluid px-4">
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-2 fw-medium text-center text-xl-start">
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown">Sobre ITLA</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Historia</a></li>
+                            <li><a class="dropdown-item" href="#">Autoridades</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" role="button" data-bs-toggle="dropdown">Oferta Académica</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Tecnólogos</a></li>
+                            <li><a class="dropdown-item" href="#">Educación Permanente</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold px-3" href="#">Admisiones</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Becas</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Estudiantes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Orbi</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark px-3" href="#" data-bs-toggle="dropdown">Docentes</a>
+                        <ul class="dropdown-menu border-0 shadow">
+                            <li><a class="dropdown-item" href="#">Portal Docente</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">ITLA Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Transparencia</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Actualidad</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark px-3" href="#">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BANNER INTERIOR -->
+    <div class="position-relative overflow-hidden">
+        <img src="cieloitla.jpg" alt="Contactos" class="w-100 object-fit-cover" style="height: 150px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-between px-5">
+            <h2 class="text-white fw-bold fs-3">Contactos</h2>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item">
+                        <a href="#" class="text-danger fw-semibold text-decoration-none">Inicio</a>
+                    </li>
+                    <li class="breadcrumb-item text-white fw-bold active" aria-current="page">Contactos</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- RECINTOS Y EXTENSIONES -->
+    <div class="container px-4 py-5">
+
+        <h2 class="fw-bold text-dark text-center mb-1">Recintos</h2>
+        <hr class="border-danger border-2 opacity-100 mx-auto mb-5" style="width: 80px;">
+
+        <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+
+            <!-- Santo Domingo Norte -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Santo Domingo Norte</h6>
+                    <p class="small text-dark mb-1">Estación Metro Mamá Tingó, Av. Hermanas Mirabal, Villa Mella, Santo Domingo Norte</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:santodomingonorte@itla.edu.do" class="text-danger small text-decoration-none">santodomingonorte@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Santo Domingo Este -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Santo Domingo Este</h6>
+                    <p class="small text-dark mb-1">Parada de la Cultura, C. Marginal Las Américas Este, Santo Domingo Este</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:extensionsde@itla.edu.do" class="text-danger small text-decoration-none">extensionsde@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Bonao -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Bonao</h6>
+                    <p class="small text-dark mb-1">Calle Duarte, Sector el 90, Centro Plaza Bonao.</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:bonao@itla.edu.do" class="text-danger small text-decoration-none">bonao@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Nagua -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Nagua</h6>
+                    <p class="small text-dark mb-1">Av. María Trinidad Sánchez, Premium Plaza, Carretera Nagua – San Francisco de Macorís (casi frente a los Bomberos)</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:nagua@itla.edu.do" class="text-danger small text-decoration-none">nagua@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Monte Plata -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Monte Plata</h6>
+                    <p class="small text-dark mb-1">Calle Fernando Arturo de Meriño, Sector La Unidad, al lado del play de softball, Monte Plata</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:monteplata@itla.edu.do" class="text-danger small text-decoration-none">monteplata@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Moca -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Moca</h6>
+                    <p class="small text-dark mb-1">Calle Activa 20-30 esq. Carlos María Rojas, Moca, Espaillat</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:moca@itla.edu.do" class="text-danger small text-decoration-none">moca@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- San Pedro de Macorís -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">San Pedro de Macorís</h6>
+                    <p class="small text-dark mb-1">Calle Marino Soler, Centro de Capacitación Tetelo Vargas (detrás del Estadio Tetelo Vargas), San Pedro de Macorís</p>
+                    <p class="small text-dark mb-1">809-951-5230</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:extension.spm@itla.edu.do" class="text-danger small text-decoration-none">extension.spm@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Pedernales -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Pedernales</h6>
+                    <p class="small text-dark mb-1">Av. Duarte 53, Pedernales</p>
+                    <p class="small text-dark mb-1">809-738-4852, Opción 2</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:pedernales@itla.edu.do" class="text-danger small text-decoration-none">pedernales@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Santiago de los Caballeros -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Santiago de los Caballeros</h6>
+                    <p class="small text-dark mb-1">Edificio Aney Muñoz II, Segundo Nivel, Av. 27 de Febrero, Santiago de los Caballeros</p>
+                    <p class="small text-dark mb-1">809-738-4852, Opción 2 Flota: 829-451-9395</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:infosantiago@itla.edu.do" class="text-danger small text-decoration-none">infosantiago@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- San Francisco de Macorís -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">San Francisco de Macorís</h6>
+                    <p class="small text-dark mb-1">Calle Duarte, entre la Esquina Calle Colón y Calle 27 de Febrero.</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 0</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:infosfm@itla.edu.do" class="text-danger small text-decoration-none">infosfm@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Sánchez Ramírez (Cotuí) -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Sánchez Ramírez (Cotuí)</h6>
+                    <p class="small text-dark mb-1">Av. Universitaria, Edif. Instituto Tecnológico de las Américas (ITLA).</p>
+                    <p class="small text-dark mb-1">809-738-4852 Opción 0</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:cotui@itla.edu.do" class="text-danger small text-decoration-none">cotui@itla.edu.do</a>
+                </div>
+            </div>
+
+            <!-- Sede La Caleta y Campus Virtual -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-2">Sede La Caleta y Campus Virtual</h6>
+                    <p class="small text-dark mb-1">Autopista Las Américas Km 27, PCSD, La Caleta, Boca Chica. Edif 4, Departamento Educación Continua</p>
+                    <p class="small text-dark mb-1">809-738-4852, Opción 0 y Opción 1. Ext. 317 273</p>
+                    <p class="small text-dark mb-2">Lunes - viernes | 8:00 a. m. - 4:00 p. m.</p>
+                    <a href="mailto:educacontinua@itla.edu.do" class="text-danger small text-decoration-none">educacontinua@itla.edu.do</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- EXTENSIONES -->
+        <h2 class="fw-bold text-dark text-center mb-1">Extensiones</h2>
+        <hr class="border-danger border-2 opacity-100 mx-auto mb-5" style="width: 80px;">
+
+        <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+
+            <!-- Académicos -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-3">Académicos</h6>
+                    <ul class="list-unstyled small text-dark">
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Tecnología Educativa 318, 319</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Centro de Excelencia en Ciencias Básicas y Humanidades 301</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Egresados 280</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Centro de Excelencia de Redes 235</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Centro de Excelencia de Software 305</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Centro de Excelencia Multimedia 212</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Centro de Excelencia Mecatrónica 299</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Educación Permanente 273, 317</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Depto. Gestión y Desarrollo Docente 216, 352</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Residencia Académica 268</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Escuela de Cine 809-738-3114</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Programas de Extensión 240, 310</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Centro de Certificaciones Internacionales 258</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Escuela de Idiomas 245</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Book Shop 343</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Administrativo -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-3">Administrativo</h6>
+                    <ul class="list-unstyled small text-dark">
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Admisiones 321, 379</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Asistencia Financiera (Becas) 307, 373</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Caja 313</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Compras 224, 385, 386</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Cuentas por cobrar 270</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Cuentas por pagar 247</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Oficina de Acceso a la Información 248</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Registro 314</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Software Factory 233</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Gerenciales -->
+            <div class="col">
+                <div class="card h-100 border rounded-3 shadow-sm p-3">
+                    <h6 class="fw-bold text-danger mb-3">Gerenciales</h6>
+                    <ul class="list-unstyled small text-dark">
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Comunicaciones 329</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Programas de Extensión 240, 308, 310</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Finanzas 246</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Gestión de Calidad 257</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento Legal 325, 230</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Operaciones 223</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Recursos Humanos 244</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Departamento de Planificación y Desarrollo 230</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Vicerrectoría Académica 241</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Dirección de Planificación y Desarrollo 238</li>
+                        <li class="mb-1"><i class="bi bi-circle-fill text-danger me-2" style="font-size: 6px;"></i>Vicerrectoría de Extensión y Desarrollo Social 209</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ESCRÍBENOS -->
+        <h2 class="fw-bold text-dark text-center mb-1">Escríbenos</h2>
+        <hr class="border-danger border-2 opacity-100 mx-auto mb-5" style="width: 80px;">
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label small fw-semibold text-dark">Nombre <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control rounded-3 border" placeholder="Escribe tu nombre">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label small fw-semibold text-dark">Correo Electrónico <span class="text-danger">*</span></label>
+                    <input type="email" class="form-control rounded-3 border" placeholder="Correo@itla.edu.do">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label small fw-semibold text-dark">Escribe tu mensaje</label>
+                    <textarea class="form-control rounded-3 border" rows="5" placeholder="Coloca aquí tu queja o sugerencia" maxlength="5000"></textarea>
+                    <p class="text-muted small mt-1">0 of 5000 max characters.</p>
+                </div>
+
+                <button type="submit" class="btn btn-danger px-4 fw-bold rounded-3">Enviar</button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BANNER INSCRÍBETE -->
+    <div class="position-relative overflow-hidden text-center">
+        <img src="Banner Campus.jpg" alt="ITLA Campus" class="w-100 object-fit-cover" style="height: 200px;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-25 d-flex align-items-center justify-content-center flex-column gap-3">
+            <h2 class="text-white fw-bold fs-3">¡Tu futuro profesional empieza aquí!</h2>
+            <a href="#" class="btn btn-danger rounded-pill px-4 fw-bold">INSCRÍBETE</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-danger text-white py-5">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+
+                <div class="col-12 col-md-3 d-flex flex-column align-items-center align-items-md-start border-end border-white border-opacity-25 pe-4">
+                    <img src="Logo ITLA.png" alt="ITLA 25 Aniversario" class="img-fluid mb-3" style="max-height: 80px;">
+                    <p class="small text-white text-opacity-75">
+                        El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Conócenos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Historia</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Autoridades</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Misión y Visión</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Contáctanos</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</li>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>info@itla.edu.do</li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Búscanos</h6>
+                    <p class="small">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11608, R.D.</p>
+                    <div class="bg-white bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center p-3">
+                        <a href="https://maps.google.com" target="_blank" class="text-white small">
+                            <i class="bi bi-geo-alt-fill me-1"></i>Ver en Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-bold text-uppercase mb-3">Infórmate</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Términos de Uso</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Política de Privacidad</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr class="border-white border-opacity-25 mt-4">
+            <div class="text-center small text-white text-opacity-75">
+                © 2026 Instituto Tecnológico de las Américas. Todos los derechos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
